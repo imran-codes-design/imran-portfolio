@@ -47,86 +47,97 @@
                 </div>
             </nav>
 
-            <!-- PROJECTS BANNER -->
-            <section class="projects-banner">
-                <div class="projects-banner-content">
-                    <h2>My Projects</h2>
-                    <p>Full-stack solutions, automation workflows, and responsive interfaces</p>
-                </div>
-            </section>
+            <!-- PROJECTS SHOWCASE -->
+            <section class="projects-section" id="projects" aria-labelledby="projects-title">
+                <h2 class="section-title" id="projects-title">Selected Projects</h2>
+                <p class="projects-intro">
+                    A selection of completed work, with source repositories and live demos where verified.
+                </p>
 
-            <!-- PROJECTS GRID -->
-            <section class="projects-section">
                 <div class="projects-grid">
+                    <article class="project-showcase-card">
+                        <img src="./assets/image/Screenshot 2026-11-11 225111.png"
+                            alt="Task Manager dashboard with task filters, charts, and a task card"
+                            loading="lazy" decoding="async">
+                        <div class="project-showcase-content">
+                            <h3>Task Manager App</h3>
+                            <p class="project-summary">
+                                A browser-based task organizer with persistent data, category filters, and a visual
+                                status dashboard.
+                            </p>
+                            <dl class="project-details">
+                                <div class="project-detail">
+                                    <dt>Problem solved</dt>
+                                    <dd>Brings work, personal, and study tasks together with clear status tracking.</dd>
+                                </div>
+                                <div class="project-detail">
+                                    <dt>My contribution</dt>
+                                    <dd>Built the interface and task workflows, integrating MockAPI persistence and
+                                        Chart.js dashboard visualizations.</dd>
+                                </div>
+                                <div class="project-detail">
+                                    <dt>Implemented features</dt>
+                                    <dd>Task creation, editing and deletion; category filters; priorities and due
+                                        dates; completed-versus-pending charts.</dd>
+                                </div>
+                            </dl>
+                            <ul class="project-stack" aria-label="Technology stack">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Bootstrap</li>
+                                <li>MockAPI</li>
+                                <li>Chart.js</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/imran-codes-design/task-manager-app" target="_blank"
+                                    rel="noopener noreferrer">GitHub repository</a>
+                                <a href="https://imran-codes-design.github.io/task-manager-app/" target="_blank"
+                                    rel="noopener noreferrer">Live demo</a>
+                            </div>
+                        </div>
+                    </article>
 
-                    <!-- Project 1 -->
-                    <div class="project-card full-width-card">
-                        <div class="project-header">
-                            <span class="project-icon">🚀</span>
-                            <h3>Flowsync SaaS Landing Page</h3>
+                    <article class="project-showcase-card">
+                        <img src="./assets/image/Screenshot 2026-09-18 232523.png"
+                            alt="Visual Studio Code showing the Flask SecureUserAPI application and JWT configuration"
+                            loading="lazy" decoding="async">
+                        <div class="project-showcase-content">
+                            <h3>Secure User Management REST API</h3>
+                            <p class="project-summary">
+                                A Flask and MySQL API for account registration, authenticated profiles, and
+                                administrator-managed user records.
+                            </p>
+                            <dl class="project-details">
+                                <div class="project-detail">
+                                    <dt>Problem solved</dt>
+                                    <dd>Demonstrates authenticated account management with administrative operations
+                                        restricted by role.</dd>
+                                </div>
+                                <div class="project-detail">
+                                    <dt>My contribution</dt>
+                                    <dd>Implemented the API endpoints and integrated MySQL, password hashing, JWT
+                                        authentication, and role-based permissions.</dd>
+                                </div>
+                                <div class="project-detail">
+                                    <dt>Implemented features</dt>
+                                    <dd>Registration and login, protected profile access, admin CRUD operations,
+                                        input validation, and appropriate HTTP responses.</dd>
+                                </div>
+                            </dl>
+                            <ul class="project-stack" aria-label="Technology stack">
+                                <li>Python</li>
+                                <li>Flask</li>
+                                <li>MySQL</li>
+                                <li>JWT</li>
+                                <li>Postman</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/imran-codes-design/decodelabs_tasks" target="_blank"
+                                    rel="noopener noreferrer">GitHub repository</a>
+                            </div>
                         </div>
-                        <div class="project-body">
-                            <p><strong>Overview:</strong> Developed a high-conversion, premium SaaS landing page
-                                leveraging semantic HTML and Tailwind CSS to translate complex design wireframes into
-                                functional code.</p>
-                            <p><strong>Technical Details:</strong> Implemented a modular component architecture and
-                                strict responsive design principles utilizing utility classes. Optimized image assets
-                                and structured the DOM to ensure sub-second rendering profiles and pixel-perfect layouts
-                                across mobile, tablet, and widescreen desktop viewports.</p>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card full-width-card">
-                        <div class="project-header">
-                            <span class="project-icon">⚡</span>
-                            <h3>Automated Content Distribution Pipeline</h3>
-                        </div>
-                        <div class="project-body">
-                            <p><strong>Overview:</strong> Architected a robust workflow automation system utilizing n8n
-                                to seamlessly bridge disparate data sources, including Google Sheets and external REST
-                                APIs.</p>
-                            <p><strong>Technical Details:</strong> Programmed custom data extraction and transformation
-                                logic to streamline digital asset generation. This system automated social media
-                                distribution, heavily reducing manual administrative hours while ensuring consistent,
-                                scheduled cross-platform content delivery without fail.</p>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card full-width-card">
-                        <div class="project-header">
-                            <span class="project-icon">🏫</span>
-                            <h3>School Management System Web Application</h3>
-                        </div>
-                        <div class="project-body">
-                            <p><strong>Overview:</strong> Engineered a secure, full-stack educational management
-                                platform utilizing PHP, MySQL, JavaScript, and Bootstrap 5.</p>
-                            <p><strong>Technical Details:</strong> Implemented strict role-based access control (RBAC)
-                                via secure PHP session management to separate Admin and Student dashboards. Developed a
-                                seamless online admission portal featuring comprehensive server-side form validation to
-                                sanitize inputs and prevent SQL injection. Handled complex CRUD operations for tracking
-                                and modifying student records dynamically.</p>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-card full-width-card">
-                        <div class="project-header">
-                            <span class="project-icon">🛒</span>
-                            <h3>Interactive E-Commerce Interface Architecture</h3>
-                        </div>
-                        <div class="project-body">
-                            <p><strong>Overview:</strong> Built a highly interactive, responsive retail storefront
-                                frontend mimicking the architecture of enterprise-level platforms like Amazon.</p>
-                            <p><strong>Technical Details:</strong> Leveraged advanced CSS techniques, including Flexbox
-                                and Grid systems, paired with custom JavaScript DOM manipulation to achieve fluid hover
-                                effects, dynamic product card rendering, and functional offcanvas navigation menus.
-                                Applied modern coding standards to ensure clean, maintainable code structure and
-                                seamless user experience.</p>
-                        </div>
-                    </div>
-
+                    </article>
                 </div>
             </section>
 
@@ -135,13 +146,14 @@
                 <h2 class="section-title">Education</h2>
                 <div class="education-card full-width-card">
                     <div class="edu-header">
-                        <h3>Islmia University of Bahawalpur</h3>
+                        <h3>The Islamia University of Bahawalpur</h3>
                         <span class="edu-location">Bahawalpur, PK</span>
                     </div>
                     <div class="edu-body">
                         <p><strong>Bachelor of Science in Computer Science</strong></p>
                         <p><span class="edu-date">Aug 2024 - Present</span></p>
-                        <p><strong>Current CGPA:</strong> 3.70</p>
+                        <p><strong>Current CGPA:</strong> 3.7/4.0</p>
+                        <p><strong>Current status:</strong> Sixth semester</p>
                         <p><strong>Relevant Coursework:</strong> Object-Oriented Programming, Data Structures &
                             Algorithms, Database Management Systems, Software Engineering, Software Architecture, Web
                             Engineering, Artificial Intelligence, Machine Learning, Data Science, Database Design</p>

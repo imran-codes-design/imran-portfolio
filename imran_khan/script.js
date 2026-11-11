@@ -259,12 +259,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (roleElement) {
         const roles = [
-            'Full Stack Web Developer',
+            'Full-Stack Developer',
+            'AI & Automation Developer',
             'React.js Developer',
             'Python Developer',
             'Data Science Enthusiast',
             'Machine Learning Enthusiast',
-            'AI & Deep Learning Enthusiast'
+            'Deep Learning Enthusiast'
         ];
 
         let roleIndex = 0;
@@ -464,7 +465,7 @@ initTypingEffect();
     // 11. CONSOLE GREETING (Developer Easter Egg)
     // ==========================================
     console.log('%c🚀 Imran Khan Portfolio', 'font-size: 24px; font-weight: bold; color: #C89B3C;');
-    console.log('%cFull Stack Web Developer |  Bahawalpur, Pakistan', 'font-size: 16px; color: #1A3C34;');
+    console.log('%cFull-Stack Developer | AI & Automation Developer | Bahawalpur, Pakistan', 'font-size: 16px; color: #1A3C34;');
     console.log('%c📧 drimran.global@gmail.com', 'font-size: 14px; color: #2B2B2B;');
     console.log('%c🔗 www.linkedin.com/in/imran-codes-design', 'font-size: 14px; color: #2B2B2B;');
     console.log('%c✨ Built with ❤️ using pure HTML, CSS & JavaScript', 'font-size: 14px; color: #C89B3C;');
@@ -475,11 +476,13 @@ initTypingEffect();
     document.addEventListener('keydown', function(e) {
         // ESC key to focus on menu
         if (e.key === 'Escape') {
-            const menuItems = document.querySelector('.menu-items');
-            if (menuItems) {
-                const firstLink = menuItems.querySelector('a');
-                if (firstLink) {
-                    firstLink.focus();
+            if (!document.querySelector('dialog[open]')) {
+                const menuItems = document.querySelector('.menu-items');
+                if (menuItems) {
+                    const firstLink = menuItems.querySelector('a');
+                    if (firstLink) {
+                        firstLink.focus();
+                    }
                 }
             }
         }
@@ -670,7 +673,8 @@ document.addEventListener('DOMContentLoaded', function() {
     // CLOSE MENU ON ESC KEY
     // ============================================
     document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && menuToggle.classList.contains('active')) {
+        if (e.key === 'Escape' && !document.querySelector('dialog[open]') &&
+            menuToggle.classList.contains('active')) {
             menuToggle.classList.remove('active');
             menuItems.classList.remove('active');
             if (menuCta) {
@@ -701,4 +705,111 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     console.log('✅ Hamburger menu initialized!');
+});
+
+document.addEventListener('DOMContentLoaded', function() {
+    const gallery = document.getElementById('certificateGallery');
+    if (!gallery) {
+        return;
+    }
+
+    const dialog = document.getElementById('credentialLightbox');
+    const imagePreview = document.getElementById('credentialLightboxImage');
+    const title = document.getElementById('credentialLightboxTitle');
+    const position = document.getElementById('credentialLightboxPosition');
+    const originalLink = document.getElementById('credentialOriginalLink');
+    const closeButton = document.getElementById('credentialLightboxClose');
+    const previousButton = document.getElementById('credentialPrevious');
+    const nextButton = document.getElementById('credentialNext');
+    const credentialButtons = Array.from(gallery.querySelectorAll(
+        '.certificate-track-window[data-direction="left"] .certificate-track-group:not([aria-hidden="true"]) .certificate-preview-button'
+    ));
+
+    if (!dialog || !imagePreview || !title || !position || !originalLink ||
+        !closeButton || !previousButton || !nextButton || credentialButtons.length === 0) {
+        console.error('The credentials gallery is missing required lightbox elements.');
+        return;
+    }
+
+    const credentials = credentialButtons.map(button => ({
+        title: button.dataset.credentialTitle,
+        url: button.dataset.documentUrl,
+        image: button.querySelector('img')
+    }));
+    let activeIndex = 0;
+    let returnFocusTarget = null;
+
+    const showCredential = index => {
+        const credential = credentials[index];
+        if (!credential || !credential.image || !credential.url) {
+            console.error('Unable to display the selected credential preview.');
+            return;
+        }
+
+        activeIndex = index;
+        title.textContent = credential.title;
+        imagePreview.src = credential.image.src;
+        imagePreview.alt = credential.image.alt;
+        originalLink.href = credential.url;
+        position.textContent = `Document ${activeIndex + 1} of ${credentials.length}`;
+    };
+
+    const openCredential = (index, trigger) => {
+        if (!Number.isInteger(index) || index < 0 || index >= credentials.length) {
+            console.error('Unable to open a credential preview with an invalid index.');
+            return;
+        }
+
+        returnFocusTarget = trigger;
+        trigger.focus();
+        showCredential(index);
+        if (!dialog.open) {
+            dialog.showModal();
+        }
+    };
+
+    const moveCredential = offset => {
+        const nextIndex = (activeIndex + offset + credentials.length) % credentials.length;
+        showCredential(nextIndex);
+    };
+
+    gallery.querySelectorAll('.certificate-track-group:not([aria-hidden="true"]) .certificate-preview-button')
+        .forEach(button => {
+            button.addEventListener('click', () => {
+                openCredential(Number(button.dataset.credentialIndex), button);
+            });
+        });
+
+    previousButton.addEventListener('click', () => moveCredential(-1));
+    nextButton.addEventListener('click', () => moveCredential(1));
+    closeButton.addEventListener('click', () => dialog.close());
+
+    dialog.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            moveCredential(-1);
+        } else if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            moveCredential(1);
+        } else if (event.key === 'Home') {
+            event.preventDefault();
+            showCredential(0);
+        } else if (event.key === 'End') {
+            event.preventDefault();
+            showCredential(credentials.length - 1);
+        }
+    });
+
+    dialog.addEventListener('click', event => {
+        if (event.target === dialog) {
+            dialog.close();
+        }
+    });
+
+    dialog.addEventListener('close', () => {
+        if (returnFocusTarget && returnFocusTarget.isConnected) {
+            returnFocusTarget.focus();
+        }
+        returnFocusTarget = null;
+    });
 });
