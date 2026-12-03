@@ -1,49 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Imran Khan - Full Stack Developer</title>
+    <meta name="description" content="Learn about Imran Khan, a Computer Science student and Full Stack Developer focused on web development, Python, and AI automation.">
+    <meta name="author" content="Imran Khan">
+    <title>About Me | Imran Khan - Full Stack Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-
-
-    <!-- ============================================================ -->
-    <!-- PAGE 5: ABOUT ME                                              -->
-    <!-- ============================================================ -->
+    <!-- PAGE: ABOUT ME -->
     <div class="page-wrapper page-five" id="page5">
         <div class="container">
 
-            <!-- ============================================ -->
-            <!-- HAMBURGER MENU - NAVIGATION                  -->
-            <!-- ============================================ -->
+            <!-- NAVIGATION -->
             <nav class="main-menu">
-                <!-- Logo -->
                 <div class="logo">
                     <span class="logo-text">IMRAN KHAN</span>
                 </div>
 
-                <!-- 🍔 Hamburger Button (Mobile) -->
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+                <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle Navigation"
+                    aria-expanded="false">
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
                     <span class="hamburger-line"></span>
                 </button>
 
-                <!-- Menu Items -->
                 <ul class="menu-items" id="menuItems">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="Experience.html">Experience</a></li>
                     <li><a href="Projects.html">Projects</a></li>
                     <li><a href="contactus.html">Contact</a></li>
-                    <li><a href="Aboutus.html" class="active">About</a></li>
+                    <li><a href="Aboutus.html" class="active" aria-current="page">About</a></li>
                 </ul>
 
-                <!-- CTA Button -->
                 <div class="menu-cta" id="menuCta">
                     <a href="contactus.html" class="btn-gold">Let's Talk</a>
                 </div>
@@ -53,207 +48,423 @@
             <section class="about-banner">
                 <div class="about-banner-content">
                     <h2>About Me</h2>
-                    <p>Full-Stack Developer focused on web applications, AI, and automation</p>
+                    <p>
+                        Computer Science student and Full Stack Developer
+                        building practical web applications and exploring
+                        AI-powered solutions.
+                    </p>
                 </div>
             </section>
 
             <!-- ABOUT INTRODUCTION -->
             <section class="about-intro">
                 <div class="about-intro-grid">
+
                     <div class="about-image">
                         <div class="profile-image-wrapper">
-                            <img src="./assets/image/WhatsApp Image 2026-08-21 at 2.38.48 PM.jpeg"
-                                alt="Imran Khan - Full Stack Developer" class="profile-image">
+                            <img
+                                src="./assets/image/WhatsApp Image 2026-08-21 at 2.38.48 PM.jpeg"
+                                alt="Imran Khan - Full Stack Developer"
+                                class="profile-image">
+                        </div>
+
+                        <div class="about-experience-badge">
+                            <span class="exp-number">BSCS</span>
+                            <span class="exp-label">Computer Science Student</span>
                         </div>
                     </div>
+
                     <div class="about-text">
                         <h3>Who Am I?</h3>
-                        <p>I'm <strong>Imran Khan</strong>, a Full-Stack Developer and AI/Automation Developer with
-                            skills across frontend and backend development, databases, data science, and machine
-                            learning.</p>
-                        <p>I'm currently pursuing a <strong>BS in Computer Science</strong> at The Islamia University
-                            of Bahawalpur. I am in my sixth semester with a CGPA of 3.7/4.0.</p>
+
+                        <p>
+                            I'm <strong>Imran Khan</strong>, a Computer Science
+                            student and Full Stack Developer passionate about
+                            designing and developing reliable, responsive,
+                            and user-friendly web applications.
+                        </p>
+
+                        <p>
+                            I'm pursuing a <strong>Bachelor of Science in
+                            Computer Science</strong> at The Islamia University
+                            of Bahawalpur, maintaining a
+                            <strong>3.70 CGPA</strong>. Alongside my academic
+                            journey, I've gained practical experience through
+                            professional web development roles, internships,
+                            and independent software projects.
+                        </p>
+
+                        <p>
+                            My development experience covers frontend
+                            interfaces, backend systems, database management,
+                            and REST API development. I also work with Python,
+                            data analysis, machine learning fundamentals,
+                            and workflow automation.
+                        </p>
+
+                        <p>
+                            My long-term career goal is to become an
+                            <strong>AI-Powered Full Stack Engineer</strong>,
+                            building intelligent software solutions that
+                            combine modern web technologies with artificial
+                            intelligence and automation.
+                        </p>
+
+                        <!-- PROFILE STATS -->
+                        <div class="about-stats">
+
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="4">0</span>
+                                <span class="stat-label">Featured Projects</span>
+                            </div>
+
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="3">0</span>
+                                <span class="stat-label">Development Experiences</span>
+                            </div>
+
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="3">0</span>
+                                <span class="stat-label">Core Development Areas</span>
+                            </div>
+
+                        </div>
                     </div>
                 </div>
             </section>
 
-            <!-- MY JOURNEY TIMELINE -->
+            <!-- MY JOURNEY -->
             <section class="journey-section">
                 <h2 class="section-title">My Journey</h2>
+
                 <div class="timeline">
+
+                    <!-- EDUCATION -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
+
                         <div class="timeline-content">
                             <span class="timeline-date">2024 - Present</span>
+
                             <h3>Bachelor of Science in Computer Science</h3>
+
                             <p>The Islamia University of Bahawalpur</p>
-                            <span class="timeline-detail">Currently in sixth semester | CGPA: 3.7/4.0 | Relevant Coursework: Object-Oriented Programming,
-                                Data Structures & Algorithms, Database Management Systems, Software Engineering,
-                                Software Architecture, Web Engineering, Artificial Intelligence, Machine Learning, Data
-                                Science, Database Design</span>
+
+                            <span class="timeline-detail">
+                                CGPA: 3.70 / 4.00.
+                                Academic focus includes Programming,
+                                Object-Oriented Programming, Data Structures
+                                and Algorithms, Database Management Systems,
+                                Software Engineering, Web Development,
+                                Artificial Intelligence, and Machine Learning.
+                            </span>
                         </div>
                     </div>
+
+                    <!-- CODETHINKER'S -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
+
                         <div class="timeline-content">
                             <span class="timeline-date">May 2025 - Nov 2025</span>
+
                             <h3>Web Developer</h3>
+
                             <p>Codethinker's, Bahawalpur, Pakistan</p>
-                            <span class="timeline-detail">Engineered robust backend architectures, modernized frontend
-                                systems, and built reusable UI components</span>
+
+                            <span class="timeline-detail">
+                                Gained practical experience in web development,
+                                working with frontend interfaces, backend
+                                functionality, and application development.
+                            </span>
                         </div>
                     </div>
+
+                    <!-- E-LANCE ACADEMY -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
+
                         <div class="timeline-content">
                             <span class="timeline-date">Aug 2026 - Present</span>
+
                             <h3>Web Developer Intern</h3>
+
                             <p>E_lance Aca.</p>
-                            <span class="timeline-detail">Building responsive web solutions and contributing to
-                                real-world projects</span>
+
+                            <span class="timeline-detail">
+                                Developing practical web development skills
+                                through project-based work and continued
+                                technical learning.
+                            </span>
                         </div>
                     </div>
+
+                    <!-- DECODELABS -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
+
                         <div class="timeline-content">
-                            <span class="timeline-date">September 7 - October 7, 2026</span>
-                            <h3>Full-Stack Developer Intern</h3>
-                            <p>DecodeLabs · Virtual Internship Program</p>
-                            <span class="timeline-detail">Internship completion certificate issued October 8, 2026</span>
+                            <span class="timeline-date">7 Sep 2026 - 7 Oct 2026</span>
+
+                            <h3>Full Stack Developer Intern</h3>
+
+                            <p>DecodeLabs · Remote</p>
+
+                            <span class="timeline-detail">
+                                Successfully completed a project-oriented
+                                internship involving practical development
+                                tasks, project milestones, and mentor-guided
+                                learning. Received a Certificate of Completion
+                                and Letter of Recommendation.
+                            </span>
                         </div>
                     </div>
+
+                    <!-- PERSONAL DEVELOPMENT -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
+
                         <div class="timeline-content">
-                            <span class="timeline-date">Aug 2026 - Present</span>
-                            <h3>Frontend Development</h3>
-                            <p>Personal Projects</p>
-                            <span class="timeline-detail">Learning new skills with deeper understanding through hands-on
-                                application</span>
+                            <span class="timeline-date">Ongoing</span>
+
+                            <h3>Independent Development</h3>
+
+                            <p>Personal Projects & Technical Learning</p>
+
+                            <span class="timeline-detail">
+                                Building and improving web applications,
+                                practising Django and Python development,
+                                exploring machine learning, and learning
+                                AI-powered workflow automation.
+                            </span>
                         </div>
                     </div>
+
                 </div>
             </section>
 
-            <!-- MY SKILLS & EXPERTISE -->
+            <!-- SKILLS AND EXPERTISE -->
             <section class="expertise-section">
                 <h2 class="section-title">What I Do Best</h2>
+
                 <div class="expertise-grid">
+
+                    <!-- FRONTEND -->
                     <div class="expertise-card">
                         <div class="expertise-icon">💻</div>
                         <h3>Frontend Development</h3>
-                        <p>Building responsive, pixel-perfect interfaces using HTML5, CSS3, JavaScript, Tailwind CSS,
-                            and Bootstrap 5. Creating seamless user experiences across all devices.</p>
+                        <p>
+                            Building responsive and interactive user interfaces
+                            using HTML5, CSS3, JavaScript, React.js, and
+                            Bootstrap. Focused on usability, accessibility,
+                            and responsive layouts.
+                        </p>
                     </div>
+
+                    <!-- BACKEND -->
                     <div class="expertise-card">
                         <div class="expertise-icon">⚙️</div>
                         <h3>Backend Development</h3>
-                        <p>Developing secure, scalable server-side architectures using PHP, MySQL, and RESTful APIs.
-                            Implementing robust database designs and efficient CRUD operations.</p>
+                        <p>
+                            Developing backend applications using Python,
+                            Django, PHP, and MySQL. Experienced in database
+                            operations, application logic, CRUD functionality,
+                            and REST API development.
+                        </p>
                     </div>
+
+                    <!-- DATABASE -->
+                    <div class="expertise-card">
+                        <div class="expertise-icon">🗄️</div>
+                        <h3>Database Management</h3>
+                        <p>
+                            Working with relational databases, database
+                            design, SQL queries, data relationships,
+                            and structured data management using MySQL.
+                        </p>
+                    </div>
+
+                    <!-- AI AND ML -->
+                    <div class="expertise-card">
+                        <div class="expertise-icon">🧠</div>
+                        <h3>AI & Machine Learning</h3>
+                        <p>
+                            Exploring machine learning concepts, supervised
+                            and unsupervised learning, data preprocessing,
+                            and Python-based data analysis using Pandas,
+                            NumPy, and Matplotlib.
+                        </p>
+                    </div>
+
+                    <!-- AUTOMATION -->
                     <div class="expertise-card">
                         <div class="expertise-icon">🤖</div>
-                        <h3>Workflow Automation</h3>
-                        <p>Creating automated pipelines using n8n, Google Sheets API, and custom integrations.
-                            Streamlining content distribution and reducing manual administrative hours.</p>
+                        <h3>AI & Workflow Automation</h3>
+                        <p>
+                            Exploring automation workflows using n8n,
+                            Python, and API integrations to connect
+                            applications and reduce repetitive tasks.
+                        </p>
                     </div>
+
+                    <!-- RESPONSIVE DESIGN -->
                     <div class="expertise-card">
                         <div class="expertise-icon">📱</div>
-                        <h3>Responsive Design</h3>
-                        <p>Implementing mobile-first designs that work flawlessly on all screen sizes. Ensuring
-                            cross-browser compatibility and optimal user experience.</p>
+                        <h3>Responsive Web Design</h3>
+                        <p>
+                            Creating mobile-friendly layouts and interfaces
+                            that adapt to different screen sizes and provide
+                            consistent user experiences.
+                        </p>
                     </div>
+
+                    <!-- API DEVELOPMENT -->
+                    <div class="expertise-card">
+                        <div class="expertise-icon">🔗</div>
+                        <h3>API Development</h3>
+                        <p>
+                            Developing and integrating REST APIs,
+                            handling application requests, managing
+                            structured responses, and connecting
+                            frontend and backend systems.
+                        </p>
+                    </div>
+
+                    <!-- SECURITY -->
                     <div class="expertise-card">
                         <div class="expertise-icon">🔐</div>
-                        <h3>Security Implementation</h3>
-                        <p>Implementing role-based access control (RBAC), SQL injection prevention, and secure session
-                            management for enterprise-grade applications.</p>
+                        <h3>Secure Development</h3>
+                        <p>
+                            Applying secure development practices including
+                            input validation, authentication, access control,
+                            safe database queries, and session management.
+                        </p>
                     </div>
+
+                    <!-- PERFORMANCE -->
                     <div class="expertise-card">
                         <div class="expertise-icon">🚀</div>
-                        <h3>Performance Optimization</h3>
-                        <p>Optimizing application performance through code refactoring, asset optimization, and
-                            implementing best practices for faster load times.</p>
+                        <h3>Code Quality & Optimization</h3>
+                        <p>
+                            Improving application quality through debugging,
+                            code organization, refactoring, efficient queries,
+                            and maintainable development practices.
+                        </p>
                     </div>
+
                 </div>
             </section>
 
-            <!-- MY VALUES -->
+            <!-- CORE VALUES -->
             <section class="values-section">
                 <h2 class="section-title">My Core Values</h2>
+
                 <div class="values-grid">
+
                     <div class="value-card">
                         <div class="value-icon">🎯</div>
-                        <h3>Excellence</h3>
-                        <p>I strive for excellence in every line of code I write, ensuring high-quality solutions that
-                            exceed expectations.</p>
+                        <h3>Quality</h3>
+                        <p>
+                            Writing clean, maintainable code and focusing
+                            on building reliable software solutions.
+                        </p>
                     </div>
+
                     <div class="value-card">
                         <div class="value-icon">🤝</div>
                         <h3>Collaboration</h3>
-                        <p>I believe in the power of teamwork and effective communication to create exceptional digital
-                            products.</p>
+                        <p>
+                            Believing in teamwork, communication,
+                            knowledge sharing, and professional collaboration.
+                        </p>
                     </div>
+
                     <div class="value-card">
                         <div class="value-icon">💡</div>
-                        <h3>Innovation</h3>
-                        <p>I continuously explore new technologies and approaches to solve problems creatively and
-                            efficiently.</p>
+                        <h3>Problem Solving</h3>
+                        <p>
+                            Approaching technical challenges logically
+                            and finding practical solutions through
+                            continuous improvement.
+                        </p>
                     </div>
+
                     <div class="value-card">
                         <div class="value-icon">📚</div>
                         <h3>Continuous Learning</h3>
-                        <p>I'm committed to lifelong learning, staying updated with the latest industry trends and
-                            technologies.</p>
+                        <p>
+                            Staying curious, learning emerging technologies,
+                            and continuously improving my development skills.
+                        </p>
                     </div>
+
                 </div>
             </section>
 
-            <!-- FUN FACTS / PERSONAL INTERESTS -->
+            <!-- BEYOND THE CODE -->
             <section class="interests-section">
                 <h2 class="section-title">Beyond The Code</h2>
+
                 <div class="interests-grid">
+
                     <div class="interest-card">
                         <span class="interest-emoji">📖</span>
-                        <h4>Reading</h4>
-                        <p>Love exploring technical books and fiction</p>
+                        <h4>Learning</h4>
+                        <p>Exploring programming concepts and new technologies.</p>
                     </div>
+
                     <div class="interest-card">
-                        <span class="interest-emoji">✈️</span>
-                        <h4>Traveling</h4>
-                        <p>Exploring new places and cultures</p>
+                        <span class="interest-emoji">💻</span>
+                        <h4>Building Projects</h4>
+                        <p>Turning ideas into practical software applications.</p>
                     </div>
+
                     <div class="interest-card">
-                        <span class="interest-emoji">🎮</span>
-                        <h4>Gaming</h4>
-                        <p>Strategy and problem-solving games</p>
+                        <span class="interest-emoji">🧩</span>
+                        <h4>Problem Solving</h4>
+                        <p>Enjoying logical thinking and technical challenges.</p>
                     </div>
+
                     <div class="interest-card">
-                        <span class="interest-emoji">🎵</span>
-                        <h4>Music</h4>
-                        <p>Enjoying diverse music genres</p>
+                        <span class="interest-emoji">🤖</span>
+                        <h4>Artificial Intelligence</h4>
+                        <p>Exploring AI tools, automation, and machine learning.</p>
                     </div>
+
                     <div class="interest-card">
-                        <span class="interest-emoji">💭</span>
-                        <h4>Philosophy</h4>
-                        <p>Thinking about technology's impact on society</p>
+                        <span class="interest-emoji">🌐</span>
+                        <h4>Technology</h4>
+                        <p>Keeping up with modern software development trends.</p>
                     </div>
+
                     <div class="interest-card">
                         <span class="interest-emoji">🌱</span>
-                        <h4>Growth</h4>
-                        <p>Always learning something new</p>
+                        <h4>Personal Growth</h4>
+                        <p>Improving technical and professional abilities.</p>
                     </div>
+
                 </div>
             </section>
 
             <!-- CALL TO ACTION -->
             <section class="about-cta">
                 <div class="cta-content">
-                    <h2>Ready to Build Something Amazing?</h2>
-                    <p>Let's collaborate on your next project and create something extraordinary together.</p>
+                    <h2>Let's Build Something Meaningful</h2>
+
+                    <p>
+                        Have an idea, a project, or an opportunity?
+                        I'm interested in connecting with developers,
+                        businesses, and teams to build useful digital solutions.
+                    </p>
+
                     <div class="cta-buttons">
-                        <a href="contactus.html" class="btn-primary">Contact Me</a>
-                        <a href="Projects.html" class="btn-outline">View My Projects</a>
+                        <a href="contactus.html" class="btn-primary">
+                            Contact Me
+                        </a>
+
+                        <a href="Projects.html" class="btn-outline">
+                            Explore My Projects
+                        </a>
                     </div>
                 </div>
             </section>
@@ -261,12 +472,19 @@
             <!-- FOOTER -->
             <footer class="main-footer">
                 <div class="footer-content">
+
                     <div class="footer-left">
                         <span class="footer-logo">IK</span>
-                        <p>Building responsive, scalable, and pixel-perfect web experiences.</p>
+
+                        <p>
+                            Building practical web applications and
+                            exploring intelligent software solutions.
+                        </p>
                     </div>
+
                     <div class="footer-center">
                         <h4>Quick Links</h4>
+
                         <ul>
                             <li><a href="index.html">Home</a></li>
                             <li><a href="Experience.html">Experience</a></li>
@@ -275,15 +493,29 @@
                             <li><a href="Aboutus.html">About</a></li>
                         </ul>
                     </div>
+
                     <div class="footer-right">
-                        <h4>Connect</h4>
+                        <h4>Connect With Me</h4>
+
                         <div class="social-links">
-                            <a href="https://www.linkedin.com/in/imran-codes-design?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-                                target="_blank">LinkedIn</a>
-                            <a href="https://github.com/imran-codes-design" target="_blank">GitHub</a>
+                            <a
+                                href="https://www.linkedin.com/in/imran-codes-design/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+
+                            <a
+                                href="https://github.com/imran-codes-design"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                GitHub
+                            </a>
                         </div>
                     </div>
+
                 </div>
+
                 <div class="footer-bottom">
                     <p>&copy; 2026 Imran Khan. All Rights Reserved.</p>
                 </div>
@@ -293,6 +525,6 @@
     </div>
 
     <script src="script.js"></script>
-</body>
 
+</body>
 </html>
