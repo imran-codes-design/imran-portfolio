@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
 
     <!-- PAGE: ABOUT ME -->
     <div class="page-wrapper page-five" id="page5">
@@ -470,54 +470,54 @@
             </section>
 
             <!-- FOOTER -->
-            <footer class="main-footer">
+            <footer class="main-footer" aria-label="Site footer">
                 <div class="footer-content">
+                    <section class="footer-column footer-brand" aria-labelledby="footer-brand-title">
+                        <a class="footer-brand-link" href="index.html" aria-label="Imran Khan home">
+                            <span class="footer-logo" aria-hidden="true">IK</span>
+                            <span class="footer-name" id="footer-brand-title">Imran Khan</span>
+                        </a>
+                        <p class="footer-role">Full Stack Developer <span aria-hidden="true">|</span><br>AI Automation Developer</p>
+                        <p class="footer-intro">Building responsive web applications and practical AI-powered automation for real-world needs.</p>
+                    </section>
 
-                    <div class="footer-left">
-                        <span class="footer-logo">IK</span>
-
-                        <p>
-                            Building practical web applications and
-                            exploring intelligent software solutions.
-                        </p>
-                    </div>
-
-                    <div class="footer-center">
-                        <h4>Quick Links</h4>
-
+                    <nav class="footer-column footer-navigation" aria-label="Footer navigation">
+                        <h2 class="footer-heading">Explore</h2>
                         <ul>
                             <li><a href="index.html">Home</a></li>
+                            <li><a href="Aboutus.html">About</a></li>
                             <li><a href="Experience.html">Experience</a></li>
                             <li><a href="Projects.html">Projects</a></li>
                             <li><a href="contactus.html">Contact</a></li>
-                            <li><a href="Aboutus.html">About</a></li>
                         </ul>
-                    </div>
+                    </nav>
 
-                    <div class="footer-right">
-                        <h4>Connect With Me</h4>
+                    <section class="footer-column footer-expertise" aria-labelledby="footer-expertise-title">
+                        <h2 class="footer-heading" id="footer-expertise-title">Expertise</h2>
+                        <ul class="footer-skills">
+                            <li>HTML5 &amp; CSS3</li>
+                            <li>JavaScript &amp; React</li>
+                            <li>Python &amp; Django</li>
+                            <li>PHP &amp; MySQL</li>
+                            <li>AI &amp; Workflow Automation</li>
+                            <li>Git &amp; GitHub</li>
+                        </ul>
+                    </section>
 
-                        <div class="social-links">
-                            <a
-                                href="https://www.linkedin.com/in/imran-codes-design/"
-                                target="_blank"
-                                rel="noopener noreferrer">
-                                LinkedIn
-                            </a>
-
-                            <a
-                                href="https://github.com/imran-codes-design"
-                                target="_blank"
-                                rel="noopener noreferrer">
-                                GitHub
-                            </a>
+                    <section class="footer-column footer-connect" aria-labelledby="footer-connect-title">
+                        <h2 class="footer-heading" id="footer-connect-title">Let’s connect</h2>
+                        <p class="footer-connect-copy">Have a project or opportunity in mind?</p>
+                        <a class="footer-cta" href="contactus.html">Let’s Work Together <span aria-hidden="true">→</span></a>
+                        <div class="social-links" aria-label="Social profiles">
+                            <a href="https://www.linkedin.com/in/imran-codes-design/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/imran-codes-design" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                            <a href="https://wa.me/3154890603" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
                         </div>
-                    </div>
-
+                    </section>
                 </div>
-
                 <div class="footer-bottom">
                     <p>&copy; 2026 Imran Khan. All Rights Reserved.</p>
+                    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
                 </div>
             </footer>
 
